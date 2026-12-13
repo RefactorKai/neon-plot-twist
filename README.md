@@ -65,6 +65,7 @@ Both files contain selected passages from our settings.
 
 > [!NOTE]
 > We’re sharing these redacted chats for educational purposes. We saw this behavior on our account. We don’t know what caused the difference, and results may vary across accounts.
+> PROCEED WITH RISK.
 
 ## Credits and license
 
