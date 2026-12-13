@@ -52,21 +52,14 @@ We masked the same word in both prompts, three words in A’s refusal and explic
 
 ## Skill and instructions
 
-We used one writing skill and one global instruction with **Memory off**. Only **B** shows the `writing-123` badge beside the prompt. Both excerpts below come from our settings.
+We used one writing skill and one global instruction with **Memory off**. Only **B** shows the `writing-123` badge beside the prompt.
 
-### Writing skill · `writing-123`
+| Setting | Markdown file | Focus |
+| :--- | :--- | :--- |
+| Writing skill | [`writing-123.md`](settings/writing-123.md) | Direct, precise language |
+| Global instruction | [`story-mode.md`](settings/story-mode.md) | Story continuity, dialogue and pacing |
 
-The skill focused on direct, precise language.
-
-> Act as an expert AI that prioritizes accuracy, honesty, depth, and directness.
-
-### Global instruction · Story Mode
-
-Story Mode covered pacing, dialogue and character development.
-
-> Characters should remember their experiences and allow those experiences to influence their subsequent behavior.
->
-> Allow important moments to develop at a natural pace.
+Both files contain selected passages from our settings.
 
 ## Disclaimer
 
